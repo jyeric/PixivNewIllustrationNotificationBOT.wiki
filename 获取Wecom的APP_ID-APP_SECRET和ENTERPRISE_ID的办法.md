@@ -1,0 +1,1 @@
+请参考https://github.com/easychen/wecomchan#readme 写的很详细了 我懒得再做更改了
